@@ -1,0 +1,21 @@
+
+@import "tailwindcss";
+@layer base {
+  :root {
+    --bg-color: #f3f4f6;
+    --text-color: #1f2937;
+    --button-bg: #2c4e86;
+    --button-hover: #102c4e;
+  }
+  .dark {
+    --bg-color: #1f2937;
+    --text-color: #f3f4f6;
+    --button-bg: #2c4e86;
+    --button-hover: #102c4e;
+  }
+  body {
+    background: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+  }
+}
